@@ -168,6 +168,9 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
 .feed-t small{color:var(--gris);font-weight:600;font-size:.74rem}
 .feed img{display:block;width:100%;height:auto}
 @media (max-width:860px){.redes-g{grid-template-columns:1fr;gap:30px}.redes-n b{font-size:34px}}
+.marca .f.dos{position:relative;overflow:hidden}
+.marca .f.dos img.foto{position:absolute;inset:0;opacity:0;transition:opacity .9s ease}
+.marca .f.dos img.foto.on{opacity:1}
 </style>
 </head>
 <body>
@@ -253,15 +256,15 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
     </div>
     <div class="marcas mas">
       <article class="marca">
-        <div class="f"><img class="foto" loading="lazy" src="assets/img/bigg.webp" alt="Campeonas del Clausura 2026 con el vale de Bigg"></div>
+        <div class="f dos"><img class="foto on" loading="lazy" src="assets/img/bigg.webp" alt="Campeonas del Clausura 2026 con el vale de Bigg"><img class="foto" loading="lazy" src="assets/img/bigg-marca.webp" alt="Frente de un local de Bigg"></div>
         <div class="t"><h3>Bigg</h3><div class="r">Entrenamiento</div><p>Un mes de entrenamiento de premio para campeones y finalistas.</p></div>
       </article>
       <article class="marca">
-        <div class="f"><img class="foto" loading="lazy" src="assets/img/sana.webp" alt="Finalistas del Clausura 2026 con el vale de Sana"></div>
+        <div class="f dos"><img class="foto on" loading="lazy" src="assets/img/sana.webp" alt="Finalistas del Clausura 2026 con el vale de Sana"><img class="foto" loading="lazy" src="assets/img/sana-marca.webp" alt="Inmersión en frío en Sana Wellness Club"></div>
         <div class="t"><h3>Sana</h3><div class="r">Wellness club</div><p>Un día completo de recuperación muscular para todo el equipo premiado.</p></div>
       </article>
       <article class="marca">
-        <div class="f"><img class="foto" loading="lazy" src="assets/img/basset.webp" alt="Campeonas del Clausura 2026 festejando con las bolsas de Basset"></div>
+        <div class="f dos"><img class="foto on" loading="lazy" src="assets/img/basset.webp" alt="Campeonas del Clausura 2026 festejando con las bolsas de Basset"><img class="foto" loading="lazy" src="assets/img/basset-marca.webp" alt="Jugadora con ropa y paleta Basset en una cancha"></div>
         <div class="t"><h3>Basset</h3><div class="r">Premios</div><p>Sus regalos en la mano de las campeonas, en pleno festejo.</p></div>
       </article>
       <article class="marca">
@@ -269,11 +272,11 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
         <div class="t"><h3>HiFi Scoring</h3><div class="r">Marcador en cancha</div><p>Su pulsador para llevar el tanteador, probado en nuestras canchas.</p></div>
       </article>
       <article class="marca">
-        <div class="f"><img class="foto" loading="lazy" src="assets/img/padelstore.webp" alt="Jugadoras de La Liga con la camiseta que lleva el logo de PadelStore.vc"></div>
+        <div class="f dos"><img class="foto on" loading="lazy" src="assets/img/padelstore.webp" alt="Jugadoras de La Liga con la camiseta que lleva el logo de PadelStore.vc"><img class="foto" loading="lazy" src="assets/img/padelstore-marca.webp" alt="Asesor de PadelStore.vc con una paleta en la cancha"></div>
         <div class="t"><h3>PadelStore.vc</h3><div class="r">Tienda de padel</div><p>Su logo en el pecho de la camiseta de La Liga, en cada partido.</p></div>
       </article>
       <article class="marca">
-        <div class="f"><img class="foto" loading="lazy" src="assets/img/migusto.webp" alt="Jugadores de La Liga con la camiseta que lleva el logo de Mi Gusto"></div>
+        <div class="f dos"><img class="foto on" loading="lazy" src="assets/img/migusto.webp" alt="Jugadores de La Liga con la camiseta que lleva el logo de Mi Gusto"><img class="foto" loading="lazy" src="assets/img/migusto-marca.webp" alt="Caja de empanadas Mi Gusto"></div>
         <div class="t"><h3>Mi Gusto</h3><div class="r">Gastronomía</div><p>Su marca en la camiseta de los jugadores, fecha tras fecha.</p></div>
       </article>
     </div>
@@ -400,6 +403,9 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
 (function(){var f=document.querySelectorAll('#pase img'),i=0;if(f.length<2)return;
 f.forEach(function(x){x.loading='eager'});
 setInterval(function(){f[i].classList.remove('on');i=(i+1)%f.length;f[i].classList.add('on')},3000)})();
+(function(){var d=document.querySelectorAll('.marca .f.dos');if(!d.length)return;
+d.forEach(function(c){c.querySelectorAll('img').forEach(function(x){x.loading='eager'})});
+setInterval(function(){d.forEach(function(c){c.querySelectorAll('img').forEach(function(x){x.classList.toggle('on')})})},3000)})();
 </script>
 </body>
 </html>
