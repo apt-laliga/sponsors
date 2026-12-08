@@ -79,6 +79,8 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
 .lista small{display:block;color:var(--gris);font-size:.92rem;font-weight:500;margin-top:3px}
 .doble{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;margin-top:52px}
 .doble img{border-radius:12px;width:100%;aspect-ratio:3/2;object-fit:cover}
+.doble video{border-radius:12px;width:100%;max-width:440px;aspect-ratio:660/704;object-fit:cover;justify-self:center;background:#cfd2d4}
+.doble.camiseta{grid-template-columns:.9fr 1.1fr}
 .doble h3{font-size:44px;margin-bottom:12px}
 .doble p{color:var(--gris);font-weight:500;margin:0}
 
@@ -143,7 +145,7 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
   .marcas:not(.mas) .marca:last-child{grid-column:1/-1}
   .marcas:not(.mas) .marca:last-child .f{aspect-ratio:16/9}
   .lista{grid-template-columns:1fr}
-  .doble{grid-template-columns:1fr;gap:22px;margin-top:38px}
+  .doble,.doble.camiseta{grid-template-columns:1fr;gap:22px;margin-top:38px}
   .eventos{grid-template-columns:1fr}
   .tres{grid-template-columns:1fr;gap:22px}
   .contacto{padding:68px 0}
@@ -246,12 +248,12 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
         <div class="t"><h3>HiFi Scoring</h3><div class="r">Marcador en cancha</div><p>Su pulsador para llevar el tanteador, probado en nuestras canchas.</p></div>
       </article>
       <article class="marca">
-        <div class="f"><img class="foto" loading="lazy" src="assets/img/padelstore.webp" alt="PadelStore.vc"></div>
-        <div class="t"><h3>PadelStore.vc</h3><div class="r">Tienda de padel</div><p>Su logo en las remeras de los jugadores.</p></div>
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/padelstore.webp" alt="Jugadoras de La Liga con la camiseta que lleva el logo de PadelStore.vc"></div>
+        <div class="t"><h3>PadelStore.vc</h3><div class="r">Tienda de padel</div><p>Su logo en el pecho de la camiseta de La Liga, en cada partido.</p></div>
       </article>
       <article class="marca">
-        <div class="f"><img class="foto" loading="lazy" src="assets/img/migusto.webp" alt="Mi Gusto"></div>
-        <div class="t"><h3>Mi Gusto</h3><div class="r">Gastronomía</div><p>Nos acompañó durante la temporada 2026.</p></div>
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/migusto.webp" alt="Jugadores de La Liga con la camiseta que lleva el logo de Mi Gusto"></div>
+        <div class="t"><h3>Mi Gusto</h3><div class="r">Gastronomía</div><p>Su marca en la camiseta de los jugadores, fecha tras fecha.</p></div>
       </article>
     </div>
     <p class="ymas">Y también <b>DisFit</b> y <b>Agile</b>.</p>
@@ -271,6 +273,14 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
       <li><span class="n">05</span><div><strong>Acciones con nuestros jugadores</strong><small>Beneficios y propuestas para más de 1.500 jugadores activos. Si tu marca necesita algo puntual, lo armamos.</small></div></li>
       <li><span class="n">06</span><div><strong>Tu logo en cada fecha</strong><small>La barra de sponsors va en los posteos de todas las fechas del torneo.</small></div></li>
     </ul>
+
+    <div class="doble camiseta">
+      <video autoplay muted loop playsinline preload="metadata" poster="assets/img/camiseta.webp" aria-label="Camiseta de La Liga con los logos de las marcas"><source src="assets/video/camiseta.mp4" type="video/mp4"></video>
+      <div>
+        <h3>Tu marca <em>en la camiseta</em></h3>
+        <p>La camiseta de La Liga lleva a las marcas en el pecho, la espalda y las mangas. Los jugadores la usan todos los domingos y sale en cada foto que subimos.</p>
+      </div>
+    </div>
 
     <div class="doble">
       <img loading="lazy" src="assets/img/cigio-apertura.webp" alt="Paletas Cigio en la mesa de premios">
@@ -319,27 +329,6 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
       <div><h3>Todo el año</h3><p>Apertura en marzo, Clausura en agosto y Master Final en noviembre. En el medio: torneos mixtos, americanos y clínicas.</p></div>
       <div><h3>Ranking oficial</h3><p>Plataforma nueva con ranking jugador por jugador. Más motivos para entrar todas las semanas.</p></div>
     </div>
-  </div>
-</section>
-
-<section class="clubes" id="clubes">
-  <div class="c">
-    <p class="kicker">Clubes, profes y organizadores</p>
-    <h2>¿Tenés un club? <em>Te llenamos el domingo</em></h2>
-    <hr class="filete">
-    <p class="intro">El domingo a la mañana es el horario más difícil de llenar. Nosotros llevamos equipos de La Liga a jugar a tu club y vos nos das un descuento en esos turnos.</p>
-    <div class="tres">
-      <div><h3>Canchas llenas</h3><p>Equipos de La Liga jugando en tu club los domingos, durante todo el torneo.</p></div>
-      <div><h3>Tu club en @aptlaliga</h3><p>Mostramos tu club en nuestras redes, para que lo conozcan todos los jugadores de La Liga.</p></div>
-      <div><h3>Si sumás equipos, ganás</h3><p>Si tenés un club, sos profe u organizás torneos y traés equipos a La Liga, hay beneficios para vos. Escribinos y te contamos.</p></div>
-    </div>
-    <p class="reels-t">Así mostramos a los clubes en @aptlaliga</p>
-    <div class="reels">
-      <a href="https://www.instagram.com/reel/DbUEVSFKwtr/" target="_blank" rel="noopener"><img loading="lazy" src="assets/img/club-wpc.webp" alt="Reel de Tomi presentando World Padel Center Pilar"><span>Reel · World Padel Center Pilar</span></a>
-      <a href="https://www.instagram.com/reel/DZ8eGTIKSx4/" target="_blank" rel="noopener"><img loading="lazy" src="assets/img/club-puntopadl.webp" alt="Reel de Tomi presentando Punto Padl"><span>Reel · Punto Padl</span></a>
-    </div>
-    <p class="ya">Ya trabajamos así con World Padel Center Pilar, .Padl, Open Tom, PPT Pilar y BM Sports, entre otros clubes.</p>
-    <a class="boton" href="https://wa.me/5491168539779?text=CLUB">Tengo un club</a>
   </div>
 </section>
 
