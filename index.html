@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sponsors · APT La Liga</title>
+<meta name="description" content="Sumá tu marca a APT La Liga, el circuito de padel amateur más grande de Buenos Aires.">
+<link rel="icon" href="assets/img/icono.png">
+<style>
+@font-face{font-family:"Bebas Neue";src:url("assets/fuentes/BebasNeue-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Montserrat";src:url("assets/fuentes/Montserrat-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{--navy:#1A4699;--amarillo:#FCFC60;--negro:#0E1116;--celeste:#2887BF;--verde:#85A584;--gris:#B9C2D6;--tarjeta:#161B24}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--negro);color:#fff;font-family:"Montserrat",Arial,sans-serif;font-size:17px;line-height:1.55}
+img{display:block;max-width:100%}
+.c{max-width:1120px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:.95;margin:0;text-transform:uppercase;letter-spacing:.01em;text-wrap:balance}
+em{font-style:normal;color:var(--amarillo)}
+.kicker{font-weight:700;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--amarillo);margin:0 0 14px}
+.filete{width:64px;height:3px;background:var(--amarillo);border:0;margin:22px 0}
+.boton{display:inline-block;background:var(--amarillo);color:var(--negro);font-weight:800;text-decoration:none;padding:1em 1.7em;border-radius:6px;letter-spacing:.02em}
+.boton:hover{filter:brightness(1.08)}
+
+/* arriba */
+.tope{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.tope img{height:64px;width:auto}
+.tope a{color:#fff;font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid var(--amarillo);padding-bottom:3px}
+
+/* portada: la foto arriba y el texto abajo, para no tapar caras */
+.portada-foto{position:relative}
+.portada-foto img{width:100%;height:600px;object-fit:cover;object-position:50% 22%}
+.portada-foto::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(180deg,rgba(14,17,22,0),var(--negro))}
+.portada-texto{padding:8px 0 64px}
+.portada-texto h1{font-size:clamp(58px,9.4vw,128px)}
+.portada-texto p.b{max-width:56ch;color:#E6EAF4;font-weight:500;font-size:1.1rem;margin:0 0 30px}
+
+/* datos */
+.datos{background:var(--navy)}
+.datos .c{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:44px;padding-bottom:44px}
+.dato{font-family:"Bebas Neue";color:var(--amarillo);font-size:76px;line-height:1}
+.dato-e{font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#DCE4F5}
+
+section{padding:76px 0}
+section h2{font-size:clamp(44px,6vw,72px)}
+section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px}
+
+/* marcas */
+.marcas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.marca{background:var(--tarjeta);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.marca .f{aspect-ratio:1/1;background:var(--navy);display:flex;align-items:center;justify-content:center}
+.marca .f img.foto{width:100%;height:100%;object-fit:cover}
+.marca .f img.logo{max-width:58%;max-height:42%;object-fit:contain}
+.marca .f span{font-family:"Bebas Neue";font-size:64px;letter-spacing:.04em}
+.marca .t{padding:20px 22px 24px}
+.marca h3{font-size:34px}
+.marca .r{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--amarillo);margin:6px 0 10px}
+.marca p{margin:0;color:var(--gris);font-size:.95rem;font-weight:500}
+.tambien{margin-top:34px;padding:24px 26px;border:1px solid rgba(255,255,255,.14);border-radius:12px}
+.tambien b{display:block;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amarillo);margin-bottom:8px}
+.tambien span{font-family:"Bebas Neue";font-size:30px;letter-spacing:.03em;line-height:1.25}
+
+/* que recibe */
+.recibe{background:#11151C}
+.lista{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px;margin:0;padding:0;list-style:none}
+.lista li{padding:22px 0;border-bottom:1px solid rgba(255,255,255,.1);display:grid;grid-template-columns:54px 1fr;gap:6px;align-items:start}
+.lista .n{font-family:"Bebas Neue";font-size:40px;color:var(--amarillo);line-height:1}
+.lista strong{display:block;font-size:1.05rem}
+.lista small{display:block;color:var(--gris);font-size:.92rem;font-weight:500;margin-top:3px}
+.doble{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;margin-top:52px}
+.doble img{border-radius:12px;width:100%;aspect-ratio:3/2;object-fit:cover}
+.doble h3{font-size:44px;margin-bottom:12px}
+.doble p{color:var(--gris);font-weight:500;margin:0}
+
+/* eventos */
+.eventos{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.evento{position:relative;border-radius:12px;overflow:hidden;background:var(--tarjeta)}
+.evento img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.evento .t{padding:20px 22px 24px}
+.evento .r{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--amarillo);margin:0 0 6px}
+.evento h3{font-size:36px}
+.evento p{margin:8px 0 0;color:var(--gris);font-size:.95rem;font-weight:500}
+.evento.sinfoto{background:var(--navy);display:flex;align-items:flex-end;min-height:230px}
+.evento.sinfoto p{color:#DCE4F5}
+
+/* lo que viene */
+.viene{background:var(--navy)}
+.viene p.intro{color:#DCE4F5}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.tres div{border-top:3px solid var(--amarillo);padding-top:16px}
+.tres h3{font-size:34px;margin-bottom:8px}
+.tres p{margin:0;color:#DCE4F5;font-size:.95rem;font-weight:500}
+
+.ya{margin:36px 0 26px;color:#E6EAF4;font-weight:600}
+/* contacto */
+.contacto{text-align:center;padding:92px 0}
+.contacto h2{font-size:clamp(56px,8.6vw,112px)}
+.contacto p{max-width:54ch;margin:22px auto 32px;color:#E6EAF4;font-weight:500;font-size:1.08rem}
+.contacto small{display:block;margin-top:18px;color:var(--gris);font-weight:500}
+
+/* pie */
+.barra{border-top:1px solid rgba(255,255,255,.12);padding:34px 0}
+.barra ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:26px 44px;align-items:center;justify-content:center}
+.barra img{height:var(--h);width:auto;opacity:.92}
+.pie{padding:26px 0 54px;text-align:center;color:var(--gris);font-size:.88rem}
+.pie strong{color:#fff}
+.lema{font-family:"Bebas Neue";font-size:30px;color:#fff;letter-spacing:.03em;margin-bottom:10px}
+
+@media (max-width:860px){
+  body{font-size:16px}
+  .c{padding:0 22px}
+  .tope img{height:52px}
+  .portada-foto img{height:340px;object-position:50% 20%}
+  .portada-texto{padding-bottom:48px}
+  .datos .c{grid-template-columns:repeat(2,1fr);gap:28px 16px;padding-top:36px;padding-bottom:36px}
+  .dato{font-size:62px}
+  section{padding:56px 0}
+  .marcas{grid-template-columns:1fr 1fr;gap:12px}
+  .marca .t{padding:14px 14px 18px}
+  .marca h3{font-size:26px}
+  .marca .r{font-size:.62rem;letter-spacing:.1em}
+  .marca p{font-size:.84rem}
+  .marca .f span{font-size:44px}
+  .marca:last-child{grid-column:1/-1}
+  .marca:last-child .f{aspect-ratio:16/9}
+  .tambien span{font-size:24px}
+  .lista{grid-template-columns:1fr}
+  .doble{grid-template-columns:1fr;gap:22px;margin-top:38px}
+  .eventos{grid-template-columns:1fr}
+  .tres{grid-template-columns:1fr;gap:22px}
+  .contacto{padding:68px 0}
+  .barra ul{gap:22px 30px}
+  .lema{font-size:23px}
+  .barra img{height:calc(var(--h)*.72)}
+}
+</style>
+</head>
+<body>
+
+<header class="c tope">
+  <img src="assets/img/logo.png" alt="Argentina Padel Tour La Liga">
+  <a href="#contacto">Sumá tu marca</a>
+</header>
+
+<div class="portada-foto"><img src="assets/img/hero.webp" alt="Campeonas del Clausura 2026 con la copa y los premios de las marcas"></div>
+<div class="c portada-texto">
+  <p class="kicker">Sponsors · Temporada 2027</p>
+  <h1>Tu marca, adentro <em>de la cancha</em></h1>
+  <hr class="filete">
+  <p class="b">APT La Liga es el circuito de padel amateur más grande de Buenos Aires. En 2026 las marcas que nos acompañaron estuvieron en las sedes, en el podio y en la mano de los jugadores. Esto es lo que hicimos juntos.</p>
+  <a class="boton" href="#contacto">Quiero sumar mi marca</a>
+</div>
+
+<div class="datos"><div class="c">
+  <div><div class="dato">+1.500</div><div class="dato-e">Jugadores activos</div></div>
+  <div><div class="dato">+50</div><div class="dato-e">Clubes y countries</div></div>
+  <div><div class="dato">25,2K</div><div class="dato-e">Seguidores en @aptlaliga</div></div>
+  <div><div class="dato">1,2M</div><div class="dato-e">Visualizaciones en Instagram en un mes, en nuestro pico</div></div>
+</div></div>
+
+<section>
+  <div class="c">
+    <p class="kicker">Apertura y Clausura 2026</p>
+    <h2>Las marcas que <em>jugaron La Liga</em></h2>
+    <hr class="filete">
+    <p class="intro">Cada marca tuvo su lugar: en la paleta, en el agua, en la pelota, en el premio que se llevó el campeón.</p>
+
+    <div class="marcas">
+      <article class="marca">
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/cigio.webp" alt="Paletas Cigio en las finales del Clausura 2026"></div>
+        <div class="t"><h3>Cigio</h3><div class="r">Paleta oficial</div><p>Paletas de premio para los campeones y stand propio con banner en los eventos.</p></div>
+      </article>
+      <article class="marca">
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/ivess.webp" alt="Botellas de Ivess para los jugadores de La Liga"></div>
+        <div class="t"><h3>Ivess</h3><div class="r">Hidratación oficial</div><p>El agua de los jugadores en las sedes, fecha tras fecha.</p></div>
+      </article>
+      <article class="marca">
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/winar.webp" alt="Tubo de pelotas Winar al lado de la cancha"></div>
+        <div class="t"><h3>Winar</h3><div class="r">Pelotas</div><p>Presente toda la temporada, en la cancha y en cada posteo de fecha.</p></div>
+      </article>
+      <article class="marca">
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/boss.webp" alt="Banner de Boss al lado de la cancha en las finales del Clausura 2026"></div>
+        <div class="t"><h3>Boss</h3><div class="r">Recuperación deportiva</div><p>Beneficio exclusivo para toda la comunidad de La Liga.</p></div>
+      </article>
+      <article class="marca">
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/wellness.webp" alt="Mesa de premios con productos de The Wellness Project"></div>
+        <div class="t"><h3>The Wellness Project</h3><div class="r">Suplementación</div><p>Un kit de suplementos para cada finalista, en la mesa de premios.</p></div>
+      </article>
+      <article class="marca">
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/anation.webp" alt="Carpa de Anation en las finales del Clausura 2026"></div>
+        <div class="t"><h3>Anation</h3><div class="r">Zapatillas</div><p>Carpa propia y premios en las finales del Clausura.</p></div>
+      </article>
+      <article class="marca">
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/just.webp" alt="Stand de Just en las finales del Clausura 2026"></div>
+        <div class="t"><h3>Just</h3><div class="r">Stand en el evento</div><p>Stand con promotora en las finales del Clausura.</p></div>
+      </article>
+      <article class="marca">
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/leal.webp" alt="Stand de Leal en un evento de La Liga"></div>
+        <div class="t"><h3>Leal</h3><div class="r">Stand en el evento</div><p>Stand propio con sus productos frente a los jugadores.</p></div>
+      </article>
+      <article class="marca">
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/oriental.webp" alt="Paquetes de yerba Oriental en el stand de las finales del Clausura 2026"></div>
+        <div class="t"><h3>Oriental</h3><div class="r">Yerba</div><p>Stand en las finales del Clausura.</p></div>
+      </article>
+    </div>
+
+    <div class="tambien">
+      <b>También nos acompañaron en 2026</b>
+      <span>PadelStore.vc · Mi Gusto · DisFit · HiFi Scoring · Bigg · Sana · Agile · Basset</span>
+    </div>
+  </div>
+</section>
+
+<section class="recibe">
+  <div class="c">
+    <p class="kicker">Qué recibe una marca</p>
+    <h2>Dónde <em>aparece</em> tu marca</h2>
+    <hr class="filete">
+    <ul class="lista">
+      <li><span class="n">01</span><div><strong>Stand en los eventos</strong><small>Tu producto frente a los jugadores, sus equipos y sus familias.</small></div></li>
+      <li><span class="n">02</span><div><strong>Tu premio en el podio</strong><small>Los campeones y finalistas se llevan tu producto y se sacan la foto con él.</small></div></li>
+      <li><span class="n">03</span><div><strong>Menciones todas las semanas</strong><small>Historias y publicaciones en @aptlaliga con tu marca, durante todo el torneo.</small></div></li>
+      <li><span class="n">04</span><div><strong>Activaciones presenciales</strong><small>Tu marca en vivo en los eventos de La Liga, con la acción que quieras hacer.</small></div></li>
+      <li><span class="n">05</span><div><strong>Acciones con nuestros jugadores</strong><small>Beneficios y propuestas para más de 1.500 jugadores activos. Si tu marca necesita algo puntual, lo armamos.</small></div></li>
+      <li><span class="n">06</span><div><strong>Tu logo en cada fecha</strong><small>La barra de sponsors va en los posteos de todas las fechas del torneo.</small></div></li>
+    </ul>
+
+    <div class="doble">
+      <img loading="lazy" src="assets/img/cigio-apertura.webp" alt="Paletas Cigio en la mesa de premios">
+      <div>
+        <h3>El jugador amateur <em>compra</em></h3>
+        <p>Juega todos los domingos, se arma el equipo, cambia la paleta, se hidrata, se recupera y vuelve. Tu marca lo acompaña justo en ese momento.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="c">
+    <p class="kicker">El año en cuatro eventos</p>
+    <h2>Lo que <em>pasó</em> en 2026</h2>
+    <hr class="filete">
+    <div class="eventos">
+      <article class="evento">
+        <img loading="lazy" src="assets/img/apertura.webp" alt="Campeonas del Apertura 2026">
+        <div class="t"><p class="r">Punto Padl · Pilar</p><h3>Finales del Apertura</h3><p>Premiación con copas, medallas y premios de las marcas.</p></div>
+      </article>
+      <article class="evento">
+        <img loading="lazy" src="assets/img/clausura.webp" alt="Equipos de damas en las finales del Clausura 2026">
+        <div class="t"><p class="r">15/11 · World Padel Center Pilar</p><h3>Finales del Clausura</h3><p>172 jugadores, 16 categorías y 8 canchas. Todas las zonas en un solo evento.</p></div>
+      </article>
+      <article class="evento sinfoto">
+        <div class="t"><p class="r">12/10 · Punto Padl · Pilar</p><h3>Torneo de Damas</h3><p>Junto a Padel Chic, una comunidad de más de 500 mujeres. 5ta y 6ta, americano de un día.</p></div>
+      </article>
+      <article class="evento sinfoto">
+        <div class="t"><p class="r">Se juega el sábado 12/12 · BM Sports · Escobar</p><h3>Master Final</h3><p>Campeones del Apertura contra campeones del Clausura, categoría por categoría.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="viene">
+  <div class="c">
+    <p class="kicker">Temporada 2027</p>
+    <h2>La Liga <em>sube de nivel</em></h2>
+    <hr class="filete">
+    <p class="intro">El año que viene hay más partidos, más equipos y más momentos para que tu marca esté.</p>
+    <div class="tres">
+      <div><h3>Tres zonas por equipos</h3><p>Zona Norte, Zona Oeste y CABA juegan interclubes, los domingos, de local y de visitante.</p></div>
+      <div><h3>Todo el año</h3><p>Apertura en marzo, Clausura en agosto y Master Final en noviembre. En el medio: torneos mixtos, americanos y clínicas.</p></div>
+      <div><h3>Ranking oficial</h3><p>Plataforma nueva con ranking jugador por jugador. Más motivos para entrar todas las semanas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="recibe" id="clubes">
+  <div class="c">
+    <p class="kicker">Clubes, profes y organizadores</p>
+    <h2>¿Tenés un club? <em>Te llenamos el domingo</em></h2>
+    <hr class="filete">
+    <p class="intro">El domingo a la mañana es el horario más difícil de llenar. Nosotros llevamos equipos de La Liga a jugar a tu club y vos nos das un descuento en esos turnos.</p>
+    <div class="tres">
+      <div><h3>Canchas llenas</h3><p>Equipos de La Liga jugando en tu club los domingos, durante todo el torneo.</p></div>
+      <div><h3>Tu club en @aptlaliga</h3><p>Mostramos tu club en nuestras redes, para que lo conozcan todos los jugadores de La Liga.</p></div>
+      <div><h3>Si sumás equipos, ganás</h3><p>Si tenés un club, sos profe u organizás torneos y traés equipos a La Liga, hay beneficios para vos. Escribinos y te contamos.</p></div>
+    </div>
+    <p class="ya">Ya trabajamos así con World Padel Center Pilar, Punto Padl y BM Sports, entre otros clubes.</p>
+    <a class="boton" href="https://wa.me/5491168539779?text=CLUB">Tengo un club</a>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <div class="c">
+    <p class="kicker">Sumate</p>
+    <h2>Tu marca <em>en el 2027</em></h2>
+    <p>Hay planes para marcas de todos los tamaños. Podés sumarte con premios para los jugadores o con inversión: lo armamos según lo que tu marca quiera poner. El Apertura arranca en marzo y las marcas se definen antes.</p>
+    <a class="boton" href="https://wa.me/5491168539779?text=SPONSOR">Escribinos por WhatsApp</a>
+    <small>WhatsApp 11 6853-9779 · Instagram @aptlaliga</small>
+  </div>
+</section>
+
+<div class="barra"><div class="c"><ul>
+  <li><img loading="lazy" src="assets/img/sp-cigio.png" alt="Cigio" style="--h:71px"></li>
+  <li><img loading="lazy" src="assets/img/sp-ivess.png" alt="Ivess" style="--h:51px"></li>
+  <li><img loading="lazy" src="assets/img/sp-winar.png" alt="Winar" style="--h:42px"></li>
+  <li><img loading="lazy" src="assets/img/sp-boss.png" alt="Boss" style="--h:67px"></li>
+  <li><img loading="lazy" src="assets/img/sp-wellness.png" alt="The Wellness Project" style="--h:24px"></li>
+</ul></div></div>
+
+<footer class="pie"><div class="c">
+  <div class="lema">Jugás amateur. Lo vivís profesional.</div>
+  <strong>APT La Liga</strong> · Argentina Padel Tour La Liga
+</div></footer>
+
+</body>
+</html>
