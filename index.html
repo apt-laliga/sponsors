@@ -28,18 +28,18 @@ em{font-style:normal;color:var(--amarillo)}
 .tope a{color:#fff;font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid var(--amarillo);padding-bottom:3px}
 
 /* portada: la foto arriba y el texto abajo, para no tapar caras */
-.portada-foto{position:relative}
-.portada-foto img{width:100%;height:600px;object-fit:cover;object-position:50% 22%}
-.portada-foto::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(180deg,rgba(14,17,22,0),var(--negro))}
-.portada-texto{padding:8px 0 64px}
-.portada-texto h1{font-size:clamp(58px,9.4vw,128px)}
-.portada-texto p.b{max-width:56ch;color:#E6EAF4;font-weight:500;font-size:1.1rem;margin:0 0 30px}
+.portada{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center;padding-top:18px;padding-bottom:72px}
+.portada-foto img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:24% 50%;border-radius:14px}
+.portada-texto h1{font-size:clamp(54px,6.9vw,84px)}
+.portada-texto p.b{max-width:50ch;color:#E6EAF4;font-weight:500;font-size:1.08rem;margin:0 0 30px}
 
 /* datos */
-.datos{background:var(--navy)}
-.datos .c{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:44px;padding-bottom:44px}
+.datos{background:#11151C;border-top:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.1)}
+.datos .c{display:grid;grid-template-columns:repeat(4,1fr);padding-top:40px;padding-bottom:40px}
+.datos .c>div{text-align:center;padding:4px 18px;border-left:1px solid rgba(255,255,255,.14)}
+.datos .c>div:first-child{border-left:0}
 .dato{font-family:"Bebas Neue";color:var(--amarillo);font-size:76px;line-height:1}
-.dato-e{font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#DCE4F5}
+.dato-e{font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gris);max-width:22ch;margin:6px auto 0}
 
 section{padding:76px 0}
 section h2{font-size:clamp(44px,6vw,72px)}
@@ -48,7 +48,7 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
 /* marcas */
 .marcas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .marca{background:var(--tarjeta);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
-.marca .f{aspect-ratio:1/1;background:var(--navy);display:flex;align-items:center;justify-content:center}
+.marca .f{aspect-ratio:1/1;background:var(--tarjeta);display:flex;align-items:center;justify-content:center}
 .marca .f img.foto{width:100%;height:100%;object-fit:cover}
 .marca .f img.logo{max-width:58%;max-height:42%;object-fit:contain}
 .marca .f span{font-family:"Bebas Neue";font-size:64px;letter-spacing:.04em}
@@ -56,9 +56,10 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
 .marca h3{font-size:34px}
 .marca .r{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--amarillo);margin:6px 0 10px}
 .marca p{margin:0;color:var(--gris);font-size:.95rem;font-weight:500}
-.tambien{margin-top:34px;padding:24px 26px;border:1px solid rgba(255,255,255,.14);border-radius:12px}
-.tambien b{display:block;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amarillo);margin-bottom:8px}
-.tambien span{font-family:"Bebas Neue";font-size:30px;letter-spacing:.03em;line-height:1.25}
+.tambien{margin:64px 0 22px}
+.tambien h3{font-size:44px}
+.ymas{margin:22px 0 0;color:var(--gris);font-weight:600}
+.ymas b{color:#fff}
 
 /* que recibe */
 .recibe{background:#11151C}
@@ -80,18 +81,22 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
 .evento .r{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--amarillo);margin:0 0 6px}
 .evento h3{font-size:36px}
 .evento p{margin:8px 0 0;color:var(--gris);font-size:.95rem;font-weight:500}
-.evento.sinfoto{background:var(--navy);display:flex;align-items:flex-end;min-height:230px}
-.evento.sinfoto p{color:#DCE4F5}
 
 /* lo que viene */
-.viene{background:var(--navy)}
-.viene p.intro{color:#DCE4F5}
+.viene{background:#11151C}
+.clubes{border-bottom:1px solid rgba(255,255,255,.1)}
 .tres{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .tres div{border-top:3px solid var(--amarillo);padding-top:16px}
 .tres h3{font-size:34px;margin-bottom:8px}
-.tres p{margin:0;color:#DCE4F5;font-size:.95rem;font-weight:500}
+.tres p{margin:0;color:var(--gris);font-size:.95rem;font-weight:500}
 
 .ya{margin:36px 0 26px;color:#E6EAF4;font-weight:600}
+.reels{display:grid;grid-template-columns:repeat(2,minmax(0,230px));gap:14px;margin:40px 0 0}
+.reels-t{margin:44px 0 0;font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--amarillo)}
+.reels-t+.reels{margin-top:14px}
+.reels a{display:block;border-radius:10px;overflow:hidden;background:var(--tarjeta);color:#fff;text-decoration:none}
+.reels img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.reels span{display:block;padding:11px 13px;font-size:.8rem;font-weight:700}
 /* contacto */
 .contacto{text-align:center;padding:92px 0}
 .contacto h2{font-size:clamp(56px,8.6vw,112px)}
@@ -110,10 +115,15 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
   body{font-size:16px}
   .c{padding:0 22px}
   .tope img{height:52px}
-  .portada-foto img{height:340px;object-position:50% 20%}
-  .portada-texto{padding-bottom:48px}
-  .datos .c{grid-template-columns:repeat(2,1fr);gap:28px 16px;padding-top:36px;padding-bottom:36px}
-  .dato{font-size:62px}
+  .portada{grid-template-columns:1fr;gap:26px;padding-top:4px;padding-bottom:48px}
+  .portada-foto{order:-1}
+  .portada-foto img{aspect-ratio:4/3;object-position:50% 30%}
+  .datos .c{grid-template-columns:repeat(2,1fr);gap:30px 0;padding-top:34px;padding-bottom:34px}
+  .datos .c>div{padding:0 10px}
+  .datos .c>div:nth-child(3){border-left:0}
+  .dato{font-size:58px}
+  .tambien{margin-top:48px}
+  .tambien h3{font-size:34px}
   section{padding:56px 0}
   .marcas{grid-template-columns:1fr 1fr;gap:12px}
   .marca .t{padding:14px 14px 18px}
@@ -121,9 +131,8 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
   .marca .r{font-size:.62rem;letter-spacing:.1em}
   .marca p{font-size:.84rem}
   .marca .f span{font-size:44px}
-  .marca:last-child{grid-column:1/-1}
-  .marca:last-child .f{aspect-ratio:16/9}
-  .tambien span{font-size:24px}
+  .marcas:not(.mas) .marca:last-child{grid-column:1/-1}
+  .marcas:not(.mas) .marca:last-child .f{aspect-ratio:16/9}
   .lista{grid-template-columns:1fr}
   .doble{grid-template-columns:1fr;gap:22px;margin-top:38px}
   .eventos{grid-template-columns:1fr}
@@ -142,20 +151,22 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
   <a href="#contacto">Sumá tu marca</a>
 </header>
 
-<div class="portada-foto"><img src="assets/img/hero.webp" alt="Campeonas del Clausura 2026 con la copa y los premios de las marcas"></div>
-<div class="c portada-texto">
+<div class="c portada">
+<div class="portada-texto">
   <p class="kicker">Sponsors · Temporada 2027</p>
   <h1>Tu marca, adentro <em>de la cancha</em></h1>
   <hr class="filete">
   <p class="b">APT La Liga es el circuito de padel amateur más grande de Buenos Aires. En 2026 las marcas que nos acompañaron estuvieron en las sedes, en el podio y en la mano de los jugadores. Esto es lo que hicimos juntos.</p>
   <a class="boton" href="#contacto">Quiero sumar mi marca</a>
 </div>
+<div class="portada-foto"><img src="assets/img/hero.webp" alt="Campeonas del Clausura 2026 con la copa y los premios de las marcas"></div>
+</div>
 
 <div class="datos"><div class="c">
   <div><div class="dato">+1.500</div><div class="dato-e">Jugadores activos</div></div>
   <div><div class="dato">+50</div><div class="dato-e">Clubes y countries</div></div>
   <div><div class="dato">25,2K</div><div class="dato-e">Seguidores en @aptlaliga</div></div>
-  <div><div class="dato">1,2M</div><div class="dato-e">Visualizaciones en Instagram en un mes, en nuestro pico</div></div>
+  <div><div class="dato">1,2M</div><div class="dato-e">Visualizaciones en nuestro mejor mes</div></div>
 </div></div>
 
 <section>
@@ -205,9 +216,36 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
     </div>
 
     <div class="tambien">
-      <b>También nos acompañaron en 2026</b>
-      <span>PadelStore.vc · Mi Gusto · DisFit · HiFi Scoring · Bigg · Sana · Agile · Basset</span>
+      <p class="kicker">También en 2026</p>
+      <h3>Más marcas que <em>estuvieron con nosotros</em></h3>
     </div>
+    <div class="marcas mas">
+      <article class="marca">
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/bigg.webp" alt="Campeonas del Clausura 2026 con el vale de Bigg"></div>
+        <div class="t"><h3>Bigg</h3><div class="r">Entrenamiento</div><p>Un mes de entrenamiento de premio para campeones y finalistas.</p></div>
+      </article>
+      <article class="marca">
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/sana.webp" alt="Finalistas del Clausura 2026 con el vale de Sana"></div>
+        <div class="t"><h3>Sana</h3><div class="r">Wellness club</div><p>Un día completo de recuperación muscular para todo el equipo premiado.</p></div>
+      </article>
+      <article class="marca">
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/basset.webp" alt="Campeonas del Clausura 2026 festejando con las bolsas de Basset"></div>
+        <div class="t"><h3>Basset</h3><div class="r">Premios</div><p>Sus regalos en la mano de las campeonas, en pleno festejo.</p></div>
+      </article>
+      <article class="marca">
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/hifi.webp" alt="Jugador con el pulsador de HiFi Scoring en la muñeca y el tanteador en la cancha"></div>
+        <div class="t"><h3>HiFi Scoring</h3><div class="r">Marcador en cancha</div><p>Su pulsador para llevar el tanteador, probado en nuestras canchas.</p></div>
+      </article>
+      <article class="marca">
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/padelstore.webp" alt="PadelStore.vc"></div>
+        <div class="t"><h3>PadelStore.vc</h3><div class="r">Tienda de padel</div><p>Su logo en las remeras de los jugadores.</p></div>
+      </article>
+      <article class="marca">
+        <div class="f"><img class="foto" loading="lazy" src="assets/img/migusto.webp" alt="Mi Gusto"></div>
+        <div class="t"><h3>Mi Gusto</h3><div class="r">Gastronomía</div><p>Nos acompañó durante la temporada 2026.</p></div>
+      </article>
+    </div>
+    <p class="ymas">Y también <b>DisFit</b> y <b>Agile</b>.</p>
   </div>
 </section>
 
@@ -249,10 +287,12 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
         <img loading="lazy" src="assets/img/clausura.webp" alt="Equipos de damas en las finales del Clausura 2026">
         <div class="t"><p class="r">15/11 · World Padel Center Pilar</p><h3>Finales del Clausura</h3><p>172 jugadores, 16 categorías y 8 canchas. Todas las zonas en un solo evento.</p></div>
       </article>
-      <article class="evento sinfoto">
+      <article class="evento">
+        <img loading="lazy" src="assets/img/damas.webp" alt="Jugadoras del Torneo de Damas en Punto Padl">
         <div class="t"><p class="r">12/10 · Punto Padl · Pilar</p><h3>Torneo de Damas</h3><p>Junto a Padel Chic, una comunidad de más de 500 mujeres. 5ta y 6ta, americano de un día.</p></div>
       </article>
-      <article class="evento sinfoto">
+      <article class="evento">
+        <img loading="lazy" src="assets/img/master.webp" alt="Campeones del Clausura 2026 festejando con la copa">
         <div class="t"><p class="r">Se juega el sábado 12/12 · BM Sports · Escobar</p><h3>Master Final</h3><p>Campeones del Apertura contra campeones del Clausura, categoría por categoría.</p></div>
       </article>
     </div>
@@ -273,7 +313,7 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
   </div>
 </section>
 
-<section class="recibe" id="clubes">
+<section class="clubes" id="clubes">
   <div class="c">
     <p class="kicker">Clubes, profes y organizadores</p>
     <h2>¿Tenés un club? <em>Te llenamos el domingo</em></h2>
@@ -283,6 +323,11 @@ section p.intro{max-width:60ch;color:var(--gris);font-weight:500;margin:0 0 36px
       <div><h3>Canchas llenas</h3><p>Equipos de La Liga jugando en tu club los domingos, durante todo el torneo.</p></div>
       <div><h3>Tu club en @aptlaliga</h3><p>Mostramos tu club en nuestras redes, para que lo conozcan todos los jugadores de La Liga.</p></div>
       <div><h3>Si sumás equipos, ganás</h3><p>Si tenés un club, sos profe u organizás torneos y traés equipos a La Liga, hay beneficios para vos. Escribinos y te contamos.</p></div>
+    </div>
+    <p class="reels-t">Así mostramos a los clubes en @aptlaliga</p>
+    <div class="reels">
+      <a href="https://www.instagram.com/reel/DbUEVSFKwtr/" target="_blank" rel="noopener"><img loading="lazy" src="assets/img/club-wpc.webp" alt="Reel de Tomi presentando World Padel Center Pilar"><span>Reel · World Padel Center Pilar</span></a>
+      <a href="https://www.instagram.com/reel/DZ8eGTIKSx4/" target="_blank" rel="noopener"><img loading="lazy" src="assets/img/club-puntopadl.webp" alt="Reel de Tomi presentando Punto Padl"><span>Reel · Punto Padl</span></a>
     </div>
     <p class="ya">Ya trabajamos así con World Padel Center Pilar, .Padl, Open Tom, PPT Pilar y BM Sports, entre otros clubes.</p>
     <a class="boton" href="https://wa.me/5491168539779?text=CLUB">Tengo un club</a>
